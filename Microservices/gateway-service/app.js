@@ -1,3 +1,4 @@
+
 const express = require('express');
 const axios = require('axios');
 const app = express();
@@ -14,15 +15,6 @@ app.get('/api/users', async (req, res) => {
     res.json(response.data);
   } catch (error) {
     res.status(500).json({ error: 'Error fetching users' });
-  }
-});
-
-app.get('/api/products', async (req, res) => {
-  try {
-    const response = await axios.get('http://product-service:3001/products');
-    res.json(response.data);
-  } catch (error) {
-    res.status(500).json({ error: 'Error fetching products' });
   }
 });
 
