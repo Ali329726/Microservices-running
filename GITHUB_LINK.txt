@@ -1,0 +1,39 @@
+HERO VIRED – DEVOPS SKILL TEST
+
+Project: Dockerized Microservices Application
+
+GitHub Repository:
+https://github.com/Ali329726/hero-vired-devops-skill-test
+
+Project Overview:
+This project was completed as part of the Hero Vired DevOps Skill Test.
+
+I selected three services out of the four available services:
+1. User Service
+2. Order Service
+3. Gateway Service
+
+Technologies Used:
+- Node.js
+- Express.js
+- Docker
+- Docker Compose
+- REST APIs
+
+Project Implementation:
+- Created Dockerfiles for all three selected services.
+- Configured Docker Compose to run the services together.
+- Connected the services using a Docker bridge network.
+- Configured the Gateway Service to communicate with User and Order Services.
+- Tested the API endpoints and verified the service responses.
+- Included project screenshots for reference.
+
+Port Configuration:
+- User Service: 13000
+- Order Service: 13002
+- Gateway Service: 13003
+
+Project Status:
+The three selected services were successfully built and run using Docker Compose. API integration and testing were also completed.
+
+Submitted as part of the Hero Vired DevOps Skill Test.
