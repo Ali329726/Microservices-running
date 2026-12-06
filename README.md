@@ -1,23 +1,17 @@
-# Hero Vired – DevOps Microservices Project
+HERO VIRED - DEVOPS SKILL TEST
 
-## Project Overview
+GitHub Repository:
+[https://github.com/Ali329726/Microservices-running](https://github.com/Ali329726/Microservices-running)
 
-This project demonstrates a microservices-based application developed using Node.js, Express.js, Docker, and Docker Compose.
+Project: Dockerized Microservices Application
 
-The application contains three independent services connected through an API Gateway.
+Selected Services:
 
-## Project Structure
+1. User Service
+2. Order Service
+3. Gateway Service
 
-- **Microservices**
-  - gateway-service
-  - order-service
-  - user-service
-- **Screenshots** – Project setup and API testing screenshots
-- **docker-compose.yml** – Docker Compose configuration
-- **.gitignore** – Files excluded from version control
-- **LICENSE** – Project license
-
-## Technologies Used
+Technologies Used:
 
 - Node.js
 - Express.js
@@ -26,58 +20,31 @@ The application contains three independent services connected through an API Gat
 - Docker Compose
 - REST APIs
 
-## Running Services and Port Configuration
+Project Implementation:
 
-The application uses the following three services:
+- Created Dockerfiles for the three selected services.
+- Configured Docker Compose.
+- Connected services using a Docker bridge network.
+- Configured API communication through the Gateway Service.
+- Built and ran all three containers.
+- Tested API endpoints and verified responses.
+- Added project screenshots and documentation.
 
-| Service         | Container Port | Host Port |
-| --------------- | -------------: | --------: |
-| User Service    |           3000 |     13000 |
-| Order Service   |           3002 |     13002 |
-| Gateway Service |           3003 |     13003 |
+Port Configuration:
 
-### Reason for Port Changes
+- User Service: Host 13000 | Container 3000
+- Order Service: Host 13002 | Container 3002
+- Gateway Service: Host 13003 | Container 3003
 
-The original host ports 3000, 3002, and 3003 were unavailable due to Windows reserved port ranges on the development machine.
+API Testing:
 
-To avoid port conflicts, alternative host ports were configured:
+- User Service health check and users endpoint.
+- Order Service health check and orders endpoint.
+- Gateway Service health check.
+- Fetching users and orders through the Gateway.
+- Creating orders through the Gateway.
 
-- User Service: 13000
-- Order Service: 13002
-- Gateway Service: 13003
+Project Status:
+The three selected services were successfully containerized using Docker Compose. API integration and testing were completed.
 
-The internal container ports remain unchanged. Docker Compose maps the alternative host ports to the original container ports.
-
-## API Endpoints
-
-### User Service
-
-- Health: http://localhost:13000/health
-- Users: http://localhost:13000/users
-
-### Order Service
-
-- Health: http://localhost:13002/health
-- Orders: http://localhost:13002/orders
-
-### Gateway Service
-
-- Health: http://localhost:13003/health
-- Fetch Users: http://localhost:13003/api/users
-- Fetch Orders: http://localhost:13003/api/orders
-- Create Order: POST http://localhost:13003/api/orders
-
-## Testing and Verification
-
-The following operations were tested successfully:
-
-- User Service health check
-- Fetching users through the API Gateway
-- Creating an order through the API Gateway
-- Fetching orders through the API Gateway
-
-## Project Status
-
-The three configured services are running through Docker Compose and communicate over a dedicated Docker network.
-
-**Project completed as part of the Hero Vired DevOps Skill Test.**
+Submitted as part of the Hero Vired DevOps Skill Test.
